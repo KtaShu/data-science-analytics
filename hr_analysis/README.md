@@ -1,23 +1,20 @@
-# Сборный проект - 2
+# HR Analytics
 
+**Project type:** Supervised machine learning (regression and classification)  
+**Context:** Yandex Practicum · Data Science Specialist · completed coursework
 
-## Данные
+## Objective
 
-В наличии были следующие данные из проведенных опросов:
-- уникальный идентификатор сотрудника;
-- отдел, в котором работает сотрудник;
-- уровень занимаемой должности;
-- уровень загруженности сотрудника;
-- длительность работы в компании (в годах);
-- было ли повышение за последний год;
-- нарушал ли сотрудник трудовой договор за последний год;
-- оценка качества работы сотрудника, которую дал руководитель;
-- ежемесячная зарплата сотрудника;
-- уровень удовлетворённости сотрудника работой в компании, целевой признак.
+Address two modelling tasks: estimate employee job satisfaction and predict whether an employee may leave the company.
 
-## Задача
+## Input data
 
-В наличии несколько задач. Первая — построить модель, которая сможет предсказать уровень удовлетворённости сотрудника на основе данных заказчика. Вторая задача — построить модель, которая сможет на основе данных заказчика предсказать то, что сотрудник уволится из компании.
+Course-provided employee survey and workplace attributes, including department, job level, workload, tenure, promotion history, work-related incidents, manager assessment, salary and job satisfaction.
 
-## Используемые библиотеки
-*pandas, numpy, scipy, matplotlib, seaborn, sklearn*
+## Analysis
+
+The tasks are framed as separate supervised learning problems. The original coursework is preserved in this directory. The project is an educational modelling exercise, not a tool for making employment decisions.
+
+**Tools:** Python, pandas, NumPy, SciPy, Matplotlib, Seaborn, scikit-learn.
+
+[Portfolio overview](../README.md)
