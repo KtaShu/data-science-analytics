@@ -1,5 +1,7 @@
 # SHM Monitoring Data Analysis
 
+> **Initial demonstration.** The expanded [SHM Analytics Lab](https://github.com/KtaShu/structural-health-monitoring) is now maintained in its own repository. The original code and results below are preserved for reference.
+
 **Reproducible structural health monitoring (SHM) time-series analytics on synthetic data.**
 
 A compact engineering-focused demonstration of minute-resolution inclinometer and accelerometer data analysis, 15-minute-ahead forecasts and sensor-quality flagging. All data and fault events are simulated; no customer records or real structural thresholds are used.
