@@ -1,7 +1,7 @@
 # Used Car Price Prediction
 
-**Project type:** Tabular regression and numerical methods  
-**Context:** Yandex Practicum · Data Science Specialist · completed coursework
+**Project type:** Tabular regression and numerical methods
+
 
 ## Objective
 
@@ -13,7 +13,7 @@ Historical vehicle listings, including body type, registration date, gearbox, en
 
 ## Analysis
 
-The modelling task is to compare approaches to price prediction using structured tabular features, including gradient boosting. Original coursework is preserved in this directory.
+The modelling task is to compare approaches to price prediction using structured tabular features, including gradient boosting. The analysis is preserved in this directory.
 
 **Tools:** Python, pandas, NumPy, Matplotlib, scikit-learn, CatBoost, LightGBM.
 
