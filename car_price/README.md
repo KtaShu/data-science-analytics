@@ -1,28 +1,20 @@
-# Численные методы
+# Used Car Price Prediction
 
+**Project type:** Tabular regression and numerical methods  
+**Context:** Yandex Practicum · Data Science Specialist · completed coursework
 
-## Данные
+## Objective
 
-Были представлены следующие данные о проданных автомобилях:
-- дата скачивания анкеты из базы
-- тип автомобильного кузова
-- год регистрации автомобиля
-- тип коробки передач
-- мощность (л. с.)
-- модель автомобиля
-- пробег (км)
-- месяц регистрации автомобиля
-- тип топлива
-- марка автомобиля
-- была машина в ремонте или нет
-- дата создания анкеты
-- количество фотографий автомобиля
-- почтовый индекс владельца анкеты (пользователя)
-- дата последней активности пользователя
+Estimate the market value of a used car from listing attributes for a vehicle price estimation application.
 
-## Задача
+## Input data
 
-Сервис по продаже автомобилей с пробегом «Не бит, не крашен» разрабатывает приложение, чтобы привлечь новых клиентов. В нём можно будет узнать рыночную стоимость своего автомобиля. Необходимо построить модель, которая умеет её определять.
+Historical vehicle listings, including body type, registration date, gearbox, engine power, model, mileage, fuel type, brand, repair status and listing metadata.
 
-## Используемые библиотеки
-*pandas, numpy, time, matplotlib, sklearn, catboost, lightgbm*
+## Analysis
+
+The modelling task is to compare approaches to price prediction using structured tabular features, including gradient boosting. Original coursework is preserved in this directory.
+
+**Tools:** Python, pandas, NumPy, Matplotlib, scikit-learn, CatBoost, LightGBM.
+
+[Portfolio overview](../README.md)
