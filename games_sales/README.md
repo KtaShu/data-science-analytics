@@ -1,24 +1,20 @@
-# Сборный проект - 1
+# Game Sales Analysis
 
+**Project type:** Exploratory data analysis and statistics  
+**Context:** Yandex Practicum · Data Science Specialist · completed coursework
 
-## Данные
+## Objective
 
-В наличии были следующие данные о продажах игр:
-- название игры
-- платформа
-- год выпуска
-- жанр игры
-- продажи в Северной Америке (миллионы проданных копий)
-- продажи в Европе (миллионы проданных копий)
-- продажи в Японии (миллионы проданных копий)
-- продажи в других странах (миллионы проданных копий)
-- оценка критиков (максимум 100)
-- оценка пользователей (максимум 10)
-- рейтинг от организации ESRB (англ. Entertainment Software Rating Board). Эта ассоциация определяет рейтинг компьютерных игр и присваивает им подходящую возрастную категорию.
+Identify patterns associated with successful video games to inform product selection and marketing campaign planning.
 
-## Задача
+## Input data
 
-Нужно выявить определяющие успешность игры закономерности. Это позволит сделать ставку на потенциально популярный продукт и спланировать рекламные кампании.  
+Historical game sales through 2016, including game title, platform, release year, genre, regional sales (North America, Europe, Japan and other regions), critic and user ratings, and ESRB age ratings.
 
-## Используемые библиотеки
-*pandas, numpy, scipy, matplotlib*
+## Analysis
+
+The project examines historical sales and game characteristics to identify commercially relevant patterns. The original analysis is preserved in this directory.
+
+**Tools:** Python, pandas, NumPy, SciPy, Matplotlib.
+
+[Portfolio overview](../README.md)
