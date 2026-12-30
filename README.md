@@ -10,9 +10,12 @@ A portfolio of practical modelling and analytical projects covering exploratory 
 | Machine Learning | [HR Analytics](hr_analysis) | Model employee satisfaction and predict employee attrition as separate supervised learning tasks. | Regression, classification · pandas, NumPy, SciPy, scikit-learn |
 | Machine Learning | [Used Car Price Prediction](car_price) | Estimate the market value of used cars based on listing attributes. | Tabular regression and gradient boosting · scikit-learn, CatBoost, LightGBM |
 | Time Series & Forecasting | [Taxi Demand Forecasting](taxi_prediction) | Forecast the number of taxi orders for the next hour from historical demand. | Time-series forecasting · statsmodels, scikit-learn, CatBoost, LightGBM |
-| Time Series & Forecasting | [SHM Monitoring Data Analysis](shm-data-analysis) | Forecast minute-resolution tilt and acceleration data and flag simulated sensor faults. | Time-series forecasting, anomaly detection · pandas, NumPy, scikit-learn, Matplotlib |
 
 Each directory contains the project objective, input data description, methods and available analysis. These are portfolio demonstrations; they are not presented as deployed production systems.
+
+## Related portfolio
+
+[Structural Health Monitoring · Analytics Lab](https://github.com/KtaShu/structural-health-monitoring) — standalone expanded SHM project with sensor quality, forecasting, an offline dashboard and an open bridge-data benchmark. The [initial SHM demonstration](shm-data-analysis) is preserved for reference.
 
 **Core stack:** Python, Jupyter, pandas, NumPy, SciPy, scikit-learn, CatBoost, LightGBM, statsmodels, Matplotlib, Seaborn.
 
