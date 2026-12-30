@@ -1,10 +1,20 @@
-# Проекты "Практикума"
+# Data Science Portfolio
 
-Данные проекты были выполнены в ходе обучения в Яндекс.Практикуме профессии "Специалист по Data Science".
+Four completed projects from the **Data Science Specialist** program at Yandex Practicum (2024). They demonstrate exploratory analysis, statistical reasoning, supervised machine learning, and time-series forecasting.
 
-| Название проекта | Описание | Статус проекта | Используемые библиотеки | 
-| :---------------------- | :---------------------- | :---------------------- | :---------------------- |
-| [Сборный проект №1](games_sales) | Выявление определяющих успешность игры закономерностей по данным продаж игр до 2016 года. | Выполнен | *pandas, numpy, scipy, matplotlib* |
-| [Сборный проект №2](hr_analysis) | Построение модели, которая сможет предсказать уровень удовлетворённости сотрудника на основе данных заказчика, и построение модели, которая сможет на основе данных заказчика предсказать то, что сотрудник уволится из компании. | Выполнен | *pandas, numpy, scipy, matplotlib, seaborn, sklearn* |
-| [Численные методы](car_price) | Определение рыночной стоимости автомобилей по данным о технических характеристиках, комплектации и ценах других автомобилей. | Выполнен | *pandas, numpy, time, matplotlib, sklearn, catboost, lightgbm* |
-| [Временные ряды](taxi_prediction) | Прогнозирование заказов такси на следующий час. | Выполнен | *pandas, numpy, statsmodels, matplotlib, sklearn, catboost, lightgbm* |
+## Projects
+
+| Project | Problem | Methods & tools |
+| --- | --- | --- |
+| [Game Sales Analysis](games_sales) | Identify factors associated with commercial success using historical game sales, platforms, genres, and reviews. | Exploratory data analysis, statistics · pandas, NumPy, SciPy, Matplotlib |
+| [HR Analytics](hr_analysis) | Model employee satisfaction and predict employee attrition as separate supervised learning tasks. | Regression, classification · pandas, NumPy, SciPy, scikit-learn |
+| [Used Car Price Prediction](car_price) | Estimate the market value of used cars based on listing attributes. | Tabular regression and gradient boosting · scikit-learn, CatBoost, LightGBM |
+| [Taxi Demand Forecasting](taxi_prediction) | Forecast the number of taxi orders for the next hour from historical demand. | Time-series forecasting · statsmodels, scikit-learn, CatBoost, LightGBM |
+
+## Repository structure
+
+Each project has its own directory, task description and original coursework materials. These are completed educational projects, not deployed production applications. The original materials are preserved; the English documentation summarizes the project scope.
+
+**Core stack:** Python, Jupyter, pandas, NumPy, SciPy, scikit-learn, CatBoost, LightGBM, statsmodels, Matplotlib, Seaborn.
+
+[Back to Denis Artamonov's GitHub profile](https://github.com/KtaShu)
