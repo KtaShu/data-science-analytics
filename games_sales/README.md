@@ -1,7 +1,7 @@
 # Game Sales Analysis
 
-**Project type:** Exploratory data analysis and statistics  
-**Context:** Yandex Practicum · Data Science Specialist · completed coursework
+**Project type:** Exploratory data analysis and statistics
+
 
 ## Objective
 
