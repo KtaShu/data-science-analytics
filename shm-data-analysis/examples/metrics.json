@@ -1,0 +1,54 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "days": 14,
+  "rows": 20160,
+  "test_start": "2026-01-12T04:48:00+00:00",
+  "horizon_minutes": 15,
+  "forecast": {
+    "tilt_mrad": {
+      "train_rows": 16053,
+      "test_rows": 4017,
+      "persistence": {
+        "MAE": 0.020543656324583482,
+        "RMSE": 0.04315768536807907
+      },
+      "ridge": {
+        "MAE": 0.013744164922414677,
+        "RMSE": 0.030695686825703394
+      }
+    },
+    "accel_rms_mm_s2": {
+      "train_rows": 16053,
+      "test_rows": 4017,
+      "persistence": {
+        "MAE": 0.5432511990224198,
+        "RMSE": 1.1864374950786851
+      },
+      "ridge": {
+        "MAE": 0.35912845164491475,
+        "RMSE": 0.8402120974547326
+      }
+    }
+  },
+  "fault_flags": {
+    "tilt_mrad": {
+      "threshold": 0.04713227191278965,
+      "flags": 56,
+      "true_positives": 36,
+      "false_positives": 20,
+      "false_negatives": 0,
+      "precision": 0.6428571428571429,
+      "recall": 1.0
+    },
+    "accel_rms_mm_s2": {
+      "threshold": 1.088612347591629,
+      "flags": 65,
+      "true_positives": 36,
+      "false_positives": 29,
+      "false_negatives": 0,
+      "precision": 0.5538461538461539,
+      "recall": 1.0
+    }
+  }
+}
